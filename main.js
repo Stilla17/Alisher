@@ -48,7 +48,7 @@ function infoPok(id) {
     moreInfo.innerHTML = `
     <img class="mx-auto" src="${pokemons[id].img}" alt="${pokemons[id].name}">
             <h2>${pokemons[id].name}</h2>
-            <p><strong>Turi: ${pokemons[id].type}</strong> </p>
+            <p><strong>Turi: ${pokemons[id].type}</strong></p>
             <p><strong>Vazni: ${pokemons[id].weight}</strong></p>
             <p><strong>Candy: ${pokemons[id].candy_count || "yoq"}</strong></p>
             <p><strong>Zaif tomonlari: ${pokemons[id].weaknesses.join(',')}</strong></p>
