@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+
+    <header>
+        <img src="./logo.png" alt="">
+
+    </header>
+
+
+    <main>
+        <section class="sec1">
+            <div class="container">
+                <div>
+                    <input id="searchPokemon" type="search" placeholder="search your pokemon">
+                    <select id="ab">
+                        <option value="sort">Sort</option>
+                        <option value="az">A->Z</option>
+                        <option value="za">Z->A</option>
+                    </select>
+
+                    <select id="kg">
+                        <option value="sortkg">sort kg</option>
+                        <option value="up">up</option>
+                        <option value="down">down</option>
+                    </select>
+                    <button class="btn4" id="search-btn">search</button>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="pokemon-container" id="pokemon-container">
+
+            </div>
+
+
+        </section>
+
+        <section>
+            <div id="infoPok"
+                class="fixed hidden top-0 right-0 z-10 bg-red-500 w-[20%] h-[100vh] items-center justify-center">
+                <button class="bg-black text-white p-4 block" id="close">X</button>
+
+            </div>
+        </section>
+    </main>
+
+
+
+
+
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
